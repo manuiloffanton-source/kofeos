@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Kofeos — кофейня в Иркутске · авторский кофе, завтраки, гонконгские вафли</title>
+    <meta name="description" content="Kofeos — две кофейни в Иркутске: ТЦ «Версаль» (ул. Академическая, 31) и ТРЦ «СолнцеМолл» (ул. Байкальская, 265в). Более 40 напитков, завтраки, брускетты, гонконгские вафли. Заказ заранее в 2ГИС." />
+    <meta name="theme-color" content="#1B100C" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kofeos — кофе, который хочется рассмотреть" />
+    <meta property="og:description" content="Авторский кофе, матча, завтраки и гонконгские вафли. Две кофейни в Иркутске." />
+    <meta property="og:image" content="./img/window-seat-1920.jpg" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" as="image" href="./img/interior-wide-960.webp" fetchpriority="low" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Kofeos",
+        "description": "Сеть кофеен в Иркутске",
+        "subOrganization": [
+          {
+            "@type": "CafeOrCoffeeShop",
+            "name": "Kofeos — ТЦ «Версаль»",
+            "servesCuisine": "Кофе, завтраки, десерты",
+            "priceRange": "₽₽",
+            "address": { "@type": "PostalAddress", "streetAddress": "ул. Академическая, 31, 1 этаж", "addressLocality": "Иркутск", "addressCountry": "RU" },
+            "openingHours": "Mo-Su 09:00-20:00"
+          },
+          {
+            "@type": "CafeOrCoffeeShop",
+            "name": "Kofeos — ТРЦ «СолнцеМолл»",
+            "servesCuisine": "Кофе, завтраки, десерты",
+            "priceRange": "₽₽",
+            "telephone": "+7 950 120-75-33",
+            "address": { "@type": "PostalAddress", "streetAddress": "ул. Байкальская, 265в, 2 этаж", "addressLocality": "Иркутск", "addressCountry": "RU" },
+            "openingHours": "Mo-Su 10:00-22:00"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <h1>Kofeos — кофейня в Иркутске</h1>
+      <p>ТЦ «Версаль», ул. Академическая, 31 — ежедневно 09:00–20:00. ТРЦ «СолнцеМолл», ул. Байкальская, 265в — ежедневно 10:00–22:00, +7 950 120-75-33.</p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
